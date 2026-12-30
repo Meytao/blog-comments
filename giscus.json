@@ -1,0 +1,4 @@
+{
+  "origins": ["https://meytao.top", "https://ethereal-9o4.pages.dev"],
+  "originsRegex": ["^http://localhost(:[0-9]+)?$", "^http://127\.0\.0\.1(:[0-9]+)?$"]
+}
